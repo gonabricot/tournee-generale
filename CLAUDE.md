@@ -45,6 +45,7 @@ Le propriétaire écrit en français : réponds en français.
    ```
    Le test doit finir sur `phase final end` avec `ERRORS 0`. Des lignes `FORCE` isolées pendant
    une distribution, c'est le bot qui clique au hasard, pas un bug.
-4. Commit, puis `git push origin main`. GitHub Pages redéploie en 1 à 2 minutes. Pour vérifier
-   le déploiement, récupérer l'URL du site et chercher la nouveauté dans la page.
+4. Commit, puis `git push origin main` (`-c push.negotiate=true` si le clone est superficiel).
+   GitHub Pages redéploie tout seul en 1 à 2 minutes. Si un navigateur est disponible, vérifier
+   sur le site (vider le cache avec `?v=N`). WebFetch ne voit pas le contenu rendu par le JS.
 5. Ne jamais committer `node_modules`.
